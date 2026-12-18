@@ -1,0 +1,6 @@
+{
+  "name": "RISHI RISKO",
+  "description": "Your Imagination. Your World. Your Original Story. Professional AI-powered original story creation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
